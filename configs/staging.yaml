@@ -1,0 +1,9 @@
+# Staging configuration
+environment: staging
+log_level: info
+database:
+  host: staging-db.example.com
+  port: 5432
+redis:
+  host: staging-redis.example.com
+  port: 6379

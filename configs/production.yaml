@@ -1,0 +1,9 @@
+# Production configuration
+environment: production
+log_level: warn
+database:
+  host: prod-db.example.com
+  port: 5432
+redis:
+  host: prod-redis.example.com
+  port: 6379
